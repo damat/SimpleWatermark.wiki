@@ -5,9 +5,11 @@ Very easy and efficient to use.
 
 ## Getting Started
 Using Simple Signature it extremely simple. Click on Add-ons > Simple Signature > Insert signature:
+
 ![](https://i.imgur.com/8TcY9FK.png)
 
 Type in the text or upload an image, tweak watermark placement if needed and hit Insert Watermark button:
+
 ![](https://i.imgur.com/G3lL9q2.png)
 
 ## I found a bug, what should I do?
