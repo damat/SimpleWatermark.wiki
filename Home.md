@@ -3,6 +3,10 @@ Simple Watermark is extremely straightforward way to add watermarks to your Goog
 
 Very easy and efficient to use.
 
+## Get the add-on
+Search G Suite Marketplace for "Simple Watermark" or just install it using this link: [https://gsuite.google.com/marketplace/app/appname/648727374914](https://gsuite.google.com/marketplace/app/appname/648727374914)
+
+
 ## Getting Started
 Using Simple Signature it extremely simple. Click on Add-ons > Simple Signature > Insert signature:
 
